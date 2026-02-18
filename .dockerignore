@@ -4,6 +4,13 @@
 /.git/
 /.gitignore
 
+
+.git
+log/*
+tmp/*
+node_modules
+vendor/bundle
+
 # Ignore bundler config.
 /.bundle
 
